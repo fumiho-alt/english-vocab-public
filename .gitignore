@@ -1,0 +1,18 @@
+# Private data: never publish
+*.db
+*.db-journal
+*.xlsx
+target1000_patterns.json
+app/data/basic_words_new_horizon_2025.json
+phrase_audit_*.json
+passage_trials_*/
+required_insertions_*/
+fixes_*/
+revision_*/
+output/
+records/
+# Environment
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
